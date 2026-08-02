@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2> Enter two numbers:</h2>
+<h3>
+    <input type="text"id="input1">
+    <input type="text"id="input2"><br><br>
+    <button id="btn1">click</button>
+
+    <h2 id="result"> the result is:</h2>
+</h3>
+</body>
+<script>
+    let b = document.getElementById("btn1");
+    let result = document.getElementById("result");
+    b.addEventListener("click",fun);
+    function fun (){
+        let firstnum = document.getElementById("input1").value;
+        let secondnum = document.getElementById("input2").value;
+        let answer = parseInt(firstnum)+parseInt(secondnum)
+        result.innerText=`the result is :${answer}`;
+    }
+</script>
+
+</html>

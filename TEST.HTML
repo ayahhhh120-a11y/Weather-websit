@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            text-align: center;
+            margin: 100px;
+
+        }
+    </style>
+</head>
+<body>
+    <H1 id="txt1">welcome </H1>
+    <button id="cliiick">click </button>
+</body>
+<script>
+    let t = document.getElementById("txt1");
+    let b = document.getElementById("cliiick");
+    b.addEventListener("click",fun);
+    function fun (){
+        t.innerHTML="اهلا وسهلا";
+        document.body.style.background="red";
+
+    }
+</script>
+
+</html>
